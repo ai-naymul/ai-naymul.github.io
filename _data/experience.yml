@@ -4,11 +4,13 @@
   also: [{ label: "app.perspectivity.co", url: "https://app.perspectivity.co" }, { label: "drishtikon.life", url: "https://drishtikon.life" }]
   role: "Founding member and lead engineer"
   when: "2024 to present"
+  # Removed 2026-12-02 at Naymul's request, restore by pasting back into the first <p>:
+  #   It is <b>a single $98 VPS</b>.
   what: |-
     <p>A platform that puts many outlets' coverage of one story side by side, marks where each one
     leans, and lets a reader question it. I own the backend and the infrastructure. The link resolver,
     the pipeline orchestrator and the Kubernetes deployment layer all started with me, and I run the
-    production cluster. It is <b>a single $98 VPS</b>.</p>
+    production cluster.</p>
     <p>The pipeline takes in thousands of articles a day and has ingested <b>more than 400,000</b>. The
     cluster serves <b>about 58,000 HTTP requests a day</b> to roughly <b>3,500 distinct client IPs</b>,
     at a 0.10 per cent 5xx rate, on a three-node MongoDB replica set.</p>
@@ -27,23 +29,24 @@
   logo: { src: "/assets/logos/fellou.webp", w: 64, h: 64 }
   role: "Research and development engineer"
   when: "Aug 2025 to Jan 2026"
+  # Removed 2026-12-02 at Naymul's request, restore as a third <p>:
+  #   Across them, <b>13 backend services</b>, 4 route groups and <b>23 custom React components</b>,
+  #   with typed contracts across the boundary. Work under confidentiality; described here at the
+  #   level that allows.
   what: |-
     <p>Sole author of three systems for an agentic browser. The first is a generative-UI proof of
     concept: the model emits a validated UI specification that renders into a live, interactive
     interface instead of a chat reply. The second runs the desktop browser on a provisioned cloud
     machine and streams it into a web page, with session lifecycle and authentication fallback.</p>
-    <p>Across them, <b>13 backend services</b>, 4 route groups and <b>23 custom React components</b>,
-    with typed contracts across the boundary. Work under confidentiality; described here at the level
-    that allows.</p>
 
 - org: "AIMarketCap"
   logo: { src: "/assets/logos/aimarketcap.webp", w: 64, h: 64 }
   role: "Technical lead"
   when: "2025 to 2026"
   what: |-
-    <p>Backend lead on a <b>seven-person team</b>, leading four people and reporting to the CEO. The
-    work covered the data platform, how far it scales, the analytics on top of it, and the interface
-    and product design.</p>
+    <p>Backend lead on a <b>seven-person team</b>, leading the backend engineering and working
+    directly with the CEO. The work covered the data platform, how far it scales, the analytics on top
+    of it, and the interface and product design.</p>
     <p>About <b>15 external data sources</b> feed it: crypto, equities, AI-tool directories, startup
     lists, social signals, web traffic. The time-series engine computes rolling metrics across
     <b>11 timeframes</b>, from 15 minutes to yearly, for roughly <b>20,000 coins</b>, behind a
@@ -54,10 +57,10 @@
     collection into a Milvus vector index, searches that index per question, writes an aggregation
     pipeline and phrases the answer. Three embedding providers are pluggable, with Milvus and pgvector
     behind it.</p>
-    <p>All of it runs on a self-managed kubeadm cluster with a private registry:
-    <b>238 Kubernetes manifests</b> and 18 Dockerfiles, including 23 network policies, 18 stateful
-    sets, 12 pod disruption budgets and 9 Prometheus service monitors, with Airflow orchestrating the
-    crypto, stock, AI-tool and web-traffic pipelines.</p>
+    <p>All of it runs on a self-managed kubeadm cluster with a private registry: Kubernetes
+    manifests and Dockerfiles covering network policies, stateful sets, pod disruption budgets and
+    Prometheus service monitors, with Airflow orchestrating the crypto, stock, AI-tool and
+    web-traffic pipelines.</p>
 
 - org: "Flannel.ai"
   url: "https://flannel.ai/"
