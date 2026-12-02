@@ -5,16 +5,22 @@ description: "Naymul Islam is an AI safety researcher and engineer. Research lea
 ---
 <div class="prose rise parts">
 
-<p>I work on whether language models stay safe when the words change. Safety training is done
-almost entirely in English. It does not always survive a change of language, register or framing,
-and almost nothing measures that outside English. I build the benchmarks that do, and the systems
-they run on.</p>
+<p>I work on how a language model's behaviour changes when the surface of a request changes but
+its content does not. Safety training teaches a model two things at once: what a dangerous request
+looks like, and which voice it should obey. Both are features of the surface. Both can be moved by
+someone who never touches the request itself. I build the measurements that show by how much.</p>
 
-<p>Three papers so far, one as first author. The newest holds a harmful request fixed and changes
-only how it is written: <b>879 requests</b>, five phrasings each, <b>18 models</b>,
+<p>Three papers so far, one as first author. The published one holds a harmful request fixed and
+changes only how it is written: <b>879 requests</b>, five phrasings each, <b>18 models</b>,
 <b>15,822 judged responses</b>. Written as newspaper prose rather than as a casual message, the
-same request is answered <b>17.5 points more often</b>. The test language is Bengali. The failure
-is not.</p>
+same request is answered <b>17.5 points more often</b>. Holding the language fixed and changing
+only the register moves the models further than changing the language does. The test language is
+Bengali. The failure is not.</p>
+
+<p>Current work is on the second surface: which channel a claim arrives on. An agent taking instructions over a protocol has to separate its own past actions from
+what the other party claims happened. I am measuring what models do when that line is not
+enforced, and whether the better-aligned ones are hit harder precisely because they defer more.
+That work is under responsible disclosure and is not public yet.</p>
 
 <p>With <a href="https://banglallm.github.io/">BanglaLLM</a>, where I am one of two research leads,
 we have released <b>224,000 Bangla instruction examples</b> and an open model family from
